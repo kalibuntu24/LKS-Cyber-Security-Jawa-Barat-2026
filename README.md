@@ -1,4 +1,4 @@
-# LKS Cyber Security Jabar 2026
+# LKS Cyber Security Jawa Barat 2026
 
 Repositori ini berisi arsip lengkap soal, deskripsi, dan resource tantangan yang telah dilombakan pada Lomba Kompetensi Siswa (LKS) Bidang Cyber Security Tingkat Provinsi Jawa Barat Tahun 2026.
 
