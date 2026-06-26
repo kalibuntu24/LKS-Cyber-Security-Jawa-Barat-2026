@@ -1,6 +1,6 @@
 # LKS Cyber Security Jabar 2026
 
-Repositori ini berisi arsip lengkap soal, deskripsi, dan resource tantangan yang telah dilombakan pada Lomba Kompetensi Siswa (LKS) Bidang IT Cyber Security Tingkat Provinsi Jawa Barat Tahun 2026.
+Repositori ini berisi arsip lengkap soal, deskripsi, dan resource tantangan yang telah dilombakan pada Lomba Kompetensi Siswa (LKS) Bidang Cyber Security Tingkat Provinsi Jawa Barat Tahun 2026.
 
 ## Struktur Tantangan
 
@@ -16,7 +16,7 @@ Peserta akan melakukan pengujian keamanan pada mesin virtual (VM) untuk mendapat
 *Catatan: Tautan pengunduhan file mesin virtual (OVA) dapat ditemukan di masing-masing direktori tantangan.*
 
 ### 2. Jeopardy
-Kumpulan tantangan berbasis pencarian flag pada berbagai kategori keamanan siber meliputi
+Kumpulan tantangan berbasis pencarian flag pada berbagai kategori keamanan siber meliputi:
 
 - **Web Exploitation**: MerchTech Custom Studio, CyberNusa Swag Store, CyberNusa Portal, CyberNusa Official Landing Page
 - **Binary Exploitation**: Admin Panel, Feedback Portal, Weapon Shop
