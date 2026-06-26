@@ -1,0 +1,16 @@
+{
+  "name": "phishing-app",
+  "version": "1.0.0",
+  "description": "Cybernusa Phishing App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "obfuscate-all": "javascript-obfuscator app.js --output ../../chall_2_dist/app.js --compact true --control-flow-flattening true --control-flow-flattening-threshold 1 --dead-code-injection true --dead-code-injection-threshold 1 --string-array true --string-array-encoding base64 --string-array-threshold 1 && javascript-obfuscator routes/auth.js --output ../../chall_2_dist/routes/auth.js --compact true --control-flow-flattening true --control-flow-flattening-threshold 1 --dead-code-injection true --dead-code-injection-threshold 1 --string-array true --string-array-encoding base64 --string-array-threshold 1 && javascript-obfuscator routes/secret.js --output ../../chall_2_dist/routes/secret.js --compact true --control-flow-flattening true --control-flow-flattening-threshold 1 --dead-code-injection true --dead-code-injection-threshold 1 --string-array true --string-array-encoding base64 --string-array-threshold 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.1.0"
+  }
+}

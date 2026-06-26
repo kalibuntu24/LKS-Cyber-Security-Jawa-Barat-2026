@@ -1,0 +1,1 @@
+flag = b"LKS{H4st4d_Br04dc4st_4tt4ck_CR7_M4g1c_0099}"
